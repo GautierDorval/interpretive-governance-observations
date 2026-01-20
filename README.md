@@ -7,6 +7,10 @@ canonical sources, and interpretive constraints.
 This is **not** a framework, product, or methodology.
 It is an **observational record**, designed to be citable, falsifiable, and auditable.
 
+## Relation to other repositories
+This repository builds upon raw field observations documented in
+semantic-observatory/machine-readability-observations, and focuses on higher-level, cross-model interpretive phenomena.
+
 ## Scope
 - Observation of real AI systems (ChatGPT, Gemini, Perplexity, Copilot, Grok)
 - Focus on interpretation, silence, citation behavior, and entity stability
