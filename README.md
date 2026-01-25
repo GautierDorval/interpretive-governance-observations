@@ -28,3 +28,10 @@ Semantic Observatory (2026). Observation 2026-01-20-governed-silence-cross-model
 
 ## License
 CC BY-NC-SA 4.0
+
+---
+
+## Evidence note
+
+This repository may reference canonical public URLs as evidence when a full specimen is published externally.
+External references are used to preserve reproducibility and do not imply endorsement.
