@@ -4,12 +4,19 @@ This repository documents **empirical observations** of how large language model
 and AI-driven search systems behave when exposed to **explicit semantic governance**,
 canonical sources, and interpretive constraints.
 
+## Quick links
+
+- This repository: https://github.com/semantic-observatory/interpretive-governance-observations
+- Raw field log (machine readability): https://github.com/https://github.com/semantic-observatory/machine-readability-observations
+- Interpretive Governance (doctrinal surface): https://interpretive-governance.org/
+- Author doctrinal site: https://gautierdorval.com/
+
 This is **not** a framework, product, or methodology.
 It is an **observational record**, designed to be citable, falsifiable, and auditable.
 
 ## Relation to other repositories
 This repository builds upon raw field observations documented in
-semantic-observatory/machine-readability-observations, and focuses on higher-level, cross-model interpretive phenomena.
+https://github.com/semantic-observatory/machine-readability-observations, and focuses on higher-level, cross-model interpretive phenomena.
 
 ## Scope
 - Observation of real AI systems (ChatGPT, Gemini, Perplexity, Copilot, Grok)
