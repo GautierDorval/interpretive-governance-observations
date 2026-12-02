@@ -47,6 +47,7 @@ The 2026-01-20 cross-model record has no complete primary transcripts in the
 distributed evidence. Its behavior claims remain reported and cannot be independently
 verified from the placeholder file. See [the evidence qualification](evidence/2026-01/README.md).
 
-The January checksum file identifies a historical revision, not the current
-README or methodology. The [2026-12-02 inventory](evidence/2026-12-02/README.md)
+The January checksum file identifies a historical revision; several current files
+have changed. See [its dated scope](evidence/2026-01/README.md).
+The [2026-12-02 inventory](evidence/2026-12-02/README.md)
 identifies the corrected documentary state without replacing the old manifest.
