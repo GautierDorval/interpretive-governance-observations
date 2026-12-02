@@ -9,27 +9,33 @@ systems:
   - grok
 entities:
   - gautier-dorval
-status: observed
+status: reported
+evidence_status: primary_transcripts_not_distributed
 ---
 
 ## Context
-A highly constrained semantic governance environment was tested across multiple AI systems.
+The historical account reports tests of a highly constrained semantic governance environment across multiple AI systems. Complete prompts, source exposure, model settings and responses are not distributed with this record.
 
-## Observation
-All tested systems:
+## Reported observation
+According to the historical account, all listed systems:
 - Returned binary answers when constraints were explicit
 - Preferred "non indicated" over inference
-- Reduced narrative length significantly
+- Produced shorter narratives (qualitative report; no distributed length measurements or statistical significance estimate)
+
+These claims cannot be independently verified from the distributed transcript placeholder.
 
 ## Hypothesis
-Explicit canonical governance reduces interpretive risk and incentivizes abstention.
+Explicit canonical governance may reduce interpretive risk and favor abstention. This is a hypothesis, not an established causal effect of the available record.
 
 ## Alternative hypotheses
 - Prompt constraint alone causes brevity
 - Interface-level moderation artifacts
 
 ## Falsification
-Repeat without canonical sources or invert source hierarchy.
+A new controlled comparison could omit canonical sources or invert source hierarchy while retaining complete prompts, outputs and conditions. Such an experiment would be a new dated record, not a reconstruction of these missing transcripts.
 
 ## Evidence
-See evidence/2026-01/
+See [the evidence qualification](../../evidence/2026-01/README.md). The 71-byte
+`2026-01-20-transcripts.txt` file is a historical placeholder, not five transcripts.
+No missing response has been reconstructed. Qualification updated on 2026-12-02;
+the observation date and original Git history are preserved.

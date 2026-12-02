@@ -12,8 +12,10 @@ Observations are conducted using two regimes:
   - Binary answers
   - Separation of facts vs hypotheses
 
-Both modes are documented when used.
-No prompt is hidden.
+These are the intended documentation requirements. A historical summary does not
+establish that all prompts and outputs are available: each record must state what
+is actually distributed. The 2026-01-20 record lacks primary transcripts and full
+prompts; see `evidence/2026-01/README.md`.
 
 ---
 
